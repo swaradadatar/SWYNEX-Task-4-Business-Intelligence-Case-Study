@@ -1,0 +1,39 @@
+SWYNEX Internship – Task 4: Business Intelligence Case Study
+
+Project: Superstore Sales Analysis
+
+This project was completed as part of my SWYNEX Internship using Microsoft Power BI Desktop.
+
+Project Overview
+The project focuses on analyzing Superstore sales data to understand sales performance, profitability, regional performance, and product categories.
+
+Tools Used
+- Microsoft Power BI Desktop
+- Power Query
+- DAX
+- Sample Superstore Dataset
+
+Key Dashboard Metrics
+- Total Sales: 200.41K
+- Total Profit: 23.62K
+- Total Orders: 434
+- Total Quantity: 3K
+
+Five Key Business Insights
+1. Sales Performance
+2. Regional Performance
+3. Product Category Analysis
+4. Monthly Sales Trends
+5. Profitability Analysis
+
+Files Included
+- Power BI Dashboard (.pbix)
+- Case Study Document (.docx)
+- Case Study PDF (.pdf)
+
+Learning Outcomes
+Learned data modeling, DAX measures, interactive dashboard development, data visualization, and business analysis.
+
+Internship:SWYNEX Technologies  
+Prepared by:Swarada Datar  
+Course:B.Sc. Artificial Intelligence and Machine Learning
